@@ -1,0 +1,36 @@
+{
+  "id": "./",
+  "name": "Mummies and Pyramids · Fact Tracker Reader",
+  "short_name": "Mummies & Pyramids",
+  "description": "잭과 애니와 함께 읽는 고대 이집트 미라와 피라미드 (pp. 1-79)",
+  "lang": "en",
+  "start_url": "./?app=1",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "background_color": "#f7f4e9",
+  "theme_color": "#263e30",
+  "icons": [
+    {
+      "src": "assets/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/app-icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
